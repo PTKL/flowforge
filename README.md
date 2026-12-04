@@ -226,3 +226,6 @@ client/
 ## License
 
 MIT
+## Author
+
+Built by **Prateek Haldar** · [GitHub](https://github.com/PTKL)
