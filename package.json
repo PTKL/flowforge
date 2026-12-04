@@ -1,0 +1,23 @@
+{
+  "name": "flowforge",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Visual workflow automation engine: drag-and-drop builder, durable queue-backed execution, live run logs.",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,magenta \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "start": "npm start -w server",
+    "test": "npm test -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
